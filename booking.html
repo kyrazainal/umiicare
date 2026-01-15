@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Tempahan Umicare</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">
+        <img src="assets/logoumicare.jpg" alt="Umicare Logo">
+        <h2>UMICARE</h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="company.html">Tentang Kami</a>
+        <a href="contact.html">Hubungi Kami</a>
+        <a href="booking.html">Tempahan</a>
+    </nav>
+</header>
+
+<!-- BOOKING SECTION -->
+<div class="container">
+
+    <div class="card booking-card">
+
+        <h1>Tempahan Perkhidmatan Umicare</h1>
+        <p class="booking-subtitle">
+            Sila isi borang di bawah untuk membuat tempahan penjagaan.
+            Staff Umicare akan menghubungi anda secepat mungkin.
+        </p>
+
+        <form action="backend/booking/save_booking.php" method="POST" class="booking-form">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Nama Pesakit</label>
+                    <input type="text" name="patient_name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Umur</label>
+                    <input type="number" name="age" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>No Kad Pengenalan</label>
+                <input type="text" name="ic_number" required>
+            </div>
+
+            <div class="form-group">
+                <label>Nama Penjaga</label>
+                <input type="text" name="guardian_name" required>
+            </div>
+
+            <div class="form-group">
+                <label>No Telefon</label>
+                <input type="text" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label>Kawasan</label>
+                <input type="text" name="area" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Jenis Tempahan</label>
+                    <select name="booking_type">
+                        <option value="Harian">Harian</option>
+                        <option value="Mingguan">Mingguan</option>
+                        <option value="Bulanan">Bulanan</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Tarikh Penjagaan</label>
+                    <input type="date" name="care_date" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-login">Hantar Tempahan</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Umicare. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
